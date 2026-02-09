@@ -1,7 +1,4 @@
 {
-    "nome": "Sol",
-    "cpf": "888888888888",
-    "idade": 800,
-    "email": "solzinhapvp@gmail.com",
-    "cep": "2000"
+    "cadastros": [],
+    "consultas": []
 }
