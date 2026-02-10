@@ -98,10 +98,10 @@ def remover_cadastro():
 
 sintomas = {
     1: ("Gripe", "Chá de gengibre com alho ajuda a fortalecer a imunidade."),
-    2: ("Dor de cabeça", "Hidratação e descanso são essenciais."),
+    2: ("Dor de cabeça", "Hidratação e descanso são essenciais. faça um chá de gengibre e óleo de hortelã"),
     3: ("Ansiedade", "Chá de camomila pode ajudar."),
-    4: ("Dor muscular", "Compressa morna e repouso."),
-    5: ("Estresse", "Respiração profunda e pausas ajudam.")
+    4: ("Dor muscular", "Compressa morna e repouso. faça um chá de gengibre e cúrcuma."),
+    5: ("Estresse", "Respiração profunda e pausas ajudam. faça um chá de camomila e melissa (ou erva-cidreira)")
 }
 
 def registrar_consulta(cpf, sintoma):
